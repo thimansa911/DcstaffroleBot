@@ -41,7 +41,7 @@ client.once("ready", () => {
 
     // Roles message with emojis
     const rolesMessage = `
-👑 Ownership  
+👑 Ownership   
 ⚜️ Founder  
 🛡️ Over Lord  
 🌌 Void Sovereign  
@@ -59,6 +59,7 @@ client.once("ready", () => {
         staffChannel.send(rolesMessage);
     }, 1800000);
 });
+
 
 client.on("messageCreate", async (message) => {
     if (message.author.bot) return;
