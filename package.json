@@ -1,16 +1,16 @@
 {
   "name": "dcbot",
   "version": "1.0.0",
-  "description": "",
+  "description": "Discord bot with staff message functionality",
   "main": "index.js",
+  "type": "commonjs",
   "scripts": {
-    "start" : "node index.js",
+    "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["discord", "bot", "staff", "roles"],
+  "author": "ScriptSphere",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "discord.js": "^14.24.2",
     "dotenv": "^17.2.3",
